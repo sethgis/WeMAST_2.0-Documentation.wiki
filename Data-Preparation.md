@@ -8,7 +8,8 @@ Few in-situ computations are however applied in the backend system to generate r
 The WeMAST geoportal system is envisioned to provide monitoring and assessment baseline information for the 4 major basins together with the existing wetland areas within the sub-basins. The basins are the Zambezi, Cuvelai, Limpopo and Okavango.
 
 The sub-indicators applied in monitoring wetland and basin conditions are largely categorized into three, in order to capture the sustainable use of the basin resources while assessing their sensitivity, exposure as well as resilience on their continuous use.
-The sub-indicators that are used to study the above conditions are listed below, with their procedures discussed in the
+The sub-indicators that are used to study the above conditions are listed below, with their procedures discussed in the [Data Preparation Manual](https://drive.google.com/file/d/1yDdZSvnr14I5uU0nMDh77FSQfpqN5N50/view?usp=sharing)
+	
 
         * Land Use Land cover 
 * 	Vegetation Phenometrics 
@@ -16,5 +17,3 @@ The sub-indicators that are used to study the above conditions are listed below,
 * 	Wetland Inventory 
 * 	Water Quality Indicators 
 * 	Flood Mapping 
-[Data Preparation Manual](https://drive.google.com/file/d/1yDdZSvnr14I5uU0nMDh77FSQfpqN5N50/view?usp=sharing)
-	
