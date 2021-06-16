@@ -1,2 +1,2 @@
-Welcome to the WeMAST_LTG2-Documentation wiki!
-This is the docs.
+Welcome to the Wetland Monitoring and Assessment Service Documentation (WeMAST)
+To access the system, please click [here](https://wemast.geoimagesolutions.com/#/dashboard)
