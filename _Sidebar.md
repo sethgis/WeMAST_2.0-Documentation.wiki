@@ -1,4 +1,4 @@
-          ![Project Logo](https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/a89bb03391509d6df0c6aca5b75e006f7c589856/Images/logo.png)
+## ![Project Logo](https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/a89bb03391509d6df0c6aca5b75e006f7c589856/Images/logo.png)
 
 
 
@@ -7,7 +7,7 @@
 
 
 
-![Sasscal](https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/a89bb03391509d6df0c6aca5b75e006f7c589856/Images/sasscal-logo-130h%20-%20Copy.png)
+# ![Sasscal](https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/a89bb03391509d6df0c6aca5b75e006f7c589856/Images/sasscal-logo-130h%20-%20Copy.png)
 
 
 
@@ -21,7 +21,7 @@
 
 
 
-Other Resources.
+### Other Resources.
 
 [Data Preparation Manual](https://drive.google.com/file/d/1yDdZSvnr14I5uU0nMDh77FSQfpqN5N50/view?usp=sharing)
 
