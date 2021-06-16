@@ -12,6 +12,7 @@ The defined areas of interest call data and are visualized in the front end, tog
 ![Wetland scale](https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/68ba8b33f9280067f4079d2aa7691518070869b6/Images/wetlandscale.JPG)
 
 * User Defined Area of Interest
+
 ![AOI](https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/3a2fddf89cf3df4dede111fce7f9068309e76a4e/Images/AOI.JPG)
 
 * Selecting time for analysis 
