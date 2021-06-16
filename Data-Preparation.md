@@ -18,3 +18,21 @@ The sub-indicators that are used to study the above conditions are listed below,
 * 	Wetland Inventory 
 * 	Water Quality Indicators 
 * 	Flood Mapping 
+
+
+Data Uploading
+=======================================================================================================
+Generally, after acquisition and the subsequent steps of data preparation, the next step is to upload the document to the database.
+In our case, this privilege belongs to the system administrators, who have the role of preparing data as soon as they are available, and later uploading the same to the system
+
+Data Downloading
+=======================================================================================================
+
+Since we have users who are interested in analysis and understanding the data that is used to develop and generate the various outputs, the linkage to the backend is therefore provided for the system.
+The users can access the data in the backend using the available QGIS plugin linkage or download the raw file as showcased in the system.
+This will allow for the user to do further analysis if need be. 
+However, the user can also access the data from the system from the end by clicking the download button.
+
+
+
+
