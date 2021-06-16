@@ -32,6 +32,9 @@ Since we have users who are interested in analysis and understanding the data th
 The users can access the data in the backend using the available QGIS plugin linkage or download the raw file as showcased in the system.
 This will allow for the user to do further analysis if need be. 
 However, the user can also access the data from the system from the end by clicking the download button as shown below.
+
+
+
 ![Data download](https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/59572125ff83ae8b97cbba2aae4b723e285295b9/Images/download%20data.JPG)
 
 
