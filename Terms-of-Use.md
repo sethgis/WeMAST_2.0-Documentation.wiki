@@ -1,0 +1,2 @@
+This system outputs and data visualized cannot be used in a legal setup as it is not an authority to solving boundary disputes.
+The contents should be used for research and the generation of insights pertaining to wetland monitoring and assessment. Therefore, all users should adhere to the creative commons licenses as highlighted on the licenses page. In case of anything, please refer to the [licenses deed](https://creativecommons.org/licenses/by/4.0/) or [The legal code of use](https://creativecommons.org/licenses/by-sa/4.0/legalcode)
