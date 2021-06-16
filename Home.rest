@@ -1,2 +1,0 @@
-Welcome to the Wetland Monitoring and Assessment Service Documentation (WeMAST)
-To access the system, please click [here](https://wemast.geoimagesolutions.com/#/dashboard)
