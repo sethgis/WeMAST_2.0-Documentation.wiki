@@ -1,0 +1,1 @@
+![Project Logo](https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/26e52b01dd85c598eaa9615c18af5a3925aa8039/Images/logo.png)
