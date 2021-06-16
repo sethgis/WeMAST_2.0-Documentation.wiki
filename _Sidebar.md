@@ -1,8 +1,6 @@
 ## ![Project Logo](https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/a89bb03391509d6df0c6aca5b75e006f7c589856/Images/logo.png)
 
-\n
-\n
-\n
+
 
 
 
