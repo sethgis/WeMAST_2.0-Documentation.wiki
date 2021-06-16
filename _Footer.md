@@ -1,1 +1,1 @@
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.weadapt.org%2Forganisation%2Fsasscal&psig=AOvVaw3Py_1E7eF7z40aYz_4XvU2&ust=1623953774836000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLDe2rHhnPECFQAAAAAdAAAAABAD
+![Sasscal Logo](https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/a89bb03391509d6df0c6aca5b75e006f7c589856/Images/sasscal-logo-130h%20-%20Copy.png)
