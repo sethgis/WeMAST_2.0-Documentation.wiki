@@ -11,7 +11,7 @@ The sub-indicators applied in monitoring wetland and basin conditions are largel
 The sub-indicators that are used to study the above conditions are listed below, with their procedures discussed in the [Data Preparation Manual](https://drive.google.com/file/d/1yDdZSvnr14I5uU0nMDh77FSQfpqN5N50/view?usp=sharing)
 	
 
-        * Land Use Land cover 
+*       Land Use Land cover 
 * 	Vegetation Phenometrics 
 * 	Water Extent 
 * 	Wetland Inventory 
