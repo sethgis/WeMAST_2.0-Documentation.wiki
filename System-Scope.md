@@ -4,6 +4,7 @@ The user can also assess their region of interest by drawing a polygon on the fr
 The defined areas of interest call data and are visualized in the front end, together with the statistics coinciding with the areas geovisualised.
 
 * At a River Basin Scale
+
 ![Basin level](https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/3f710eaf134a9972c4f9f10792ba9f68272688ac/Images/basin%20level.JPG).
 
 * At wetland scale
