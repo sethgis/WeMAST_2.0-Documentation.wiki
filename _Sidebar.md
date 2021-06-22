@@ -16,12 +16,12 @@
 
 ### Other Resources.
 
-[Data Preparation Manual](https://drive.google.com/file/d/1yDdZSvnr14I5uU0nMDh77FSQfpqN5N50/view?usp=sharing)
+Data Preparation Manual
 
 
 
 
-[Service Development Plan](https://drive.google.com/file/d/1LPR1esr_csWjgEWfqRgkNZsGBxmE6uUs/view?usp=sharing)
+Service Development Plan
 
 
 
