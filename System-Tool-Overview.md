@@ -13,4 +13,4 @@ The various tools in the system are highlighted below.
 * System metadata.
 
 
-![metadata](https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/3a2fddf89cf3df4dede111fce7f9068309e76a4e/Images/Metadata.PNG)
+![metadata_](https://user-images.githubusercontent.com/78821329/232030663-7084c18b-4043-477b-ab7c-416feab2b176.jpg)
