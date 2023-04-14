@@ -1,7 +1,8 @@
 WeMAST system is designed to visualize the sub-indicators and allow for on-fly computation.
 The various tools in the system are highlighted below.
 
-![System Overview](https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/3a2fddf89cf3df4dede111fce7f9068309e76a4e/Images/SysOverview222.png)
+![components_](https://user-images.githubusercontent.com/78821329/232029545-f9e349ae-11c7-494c-9925-44ec209915bb.JPG)
+
 
 1. Chart section: showing graphs and description
 2. Registration panel
