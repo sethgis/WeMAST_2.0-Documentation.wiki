@@ -13,4 +13,5 @@ The various tools in the system are highlighted below.
 * System metadata.
 
 
-![metadata_](https://user-images.githubusercontent.com/78821329/232030663-7084c18b-4043-477b-ab7c-416feab2b176.jpg)
+![components_](https://user-images.githubusercontent.com/78821329/232048386-114c67c0-70cd-4658-bea3-2a09a5bbba4d.JPG)
+
