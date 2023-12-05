@@ -1,7 +1,7 @@
 Additional Features that have been added to the WeMAST geoportal include:
 1. **Custom Polygon**
 2. **Custom Shapefile**
-3. **Geocoding**
+3. **Geocoding & Reverse Geocoding**
 4. **TimeSeries Monitoring**
 
 #  Custom Polygon
