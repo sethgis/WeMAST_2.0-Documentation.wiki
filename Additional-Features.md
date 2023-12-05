@@ -52,4 +52,16 @@ One of the new features to be added to the second phase of the  WeMAST platform 
 
 ![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/ab4d17ea-bdcb-4c94-9036-d6ac401e7c08)
 
+### Reverse Geocoding
+In addition to searching for a place by placename, a user can also search for a place using coordinates. This is known as reverse geocoding. 
+### Steps
+1. Request a layer for a specific basin
+2. Enter the coordinates for an address of your choice on the geocoding control and press enter
+3. A point marker will be added to the map.
+
+![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/25d7c9c1-cca1-4e06-865b-6ec5a7573f94)
+
+![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/24a81b4f-f8a0-4c62-9af2-91ad426fb20b)
+
+
 
