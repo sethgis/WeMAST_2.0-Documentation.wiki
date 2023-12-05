@@ -39,6 +39,6 @@ The time series aspect can also be visualized as a line graph.
  Vegetation Cover Timeseries
 ![ndvi_timeseries](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/e92ff739-7063-4ae9-9def-8fb9e7a849cc)
 
-Soil Moisture Index
+Soil Moisture Index Timeseries
 ![smi_timeseries](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/9956bee5-c354-4241-a78f-3faa78546bbb)
 
