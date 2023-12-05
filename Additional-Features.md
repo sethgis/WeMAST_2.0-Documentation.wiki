@@ -25,3 +25,17 @@ Just like the custom polygon, the user can also upload a custom shapefile using 
 
 
 ![Group 15custom_shapefile](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/752766a0-d9eb-4687-aee1-de1aab8db0c2)
+
+
+# Timeseries Monitoring
+The time series aspect can also be visualized as a line graph.
+### Steps 
+1. Request a layer for a specific basin
+2. Click on the layer; a point marker will be added to the map and values for the layer will be generated for a number of years, i.e from the year 2016 to 2022.
+3. These values are represented as a line graph on the statistics panel
+4. To visualize timeseries data for another point, click on another point on the map. The statistics will change dynamically
+
+
+ 
+![smi_timeseries](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/9956bee5-c354-4241-a78f-3faa78546bbb)
+
