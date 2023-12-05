@@ -4,7 +4,7 @@ Additional Features that have been added to the WeMAST geoportal include:
 3. **Geocoding**
 4. **TimeSeries Monitoring**
 
-### Custom Polygon
+#  Custom Polygon
 In addition to a user visualizing a layer for a whole basin, the user can also draw a custom polygon using the draw control on the layer and get a layer that is clipped to the drawn polygon.
 ### Steps
 1. Request a layer for a specific basin
@@ -15,7 +15,7 @@ In addition to a user visualizing a layer for a whole basin, the user can also d
 
 
 
-### Custom Shapefile
+#  Custom Shapefile
 Just like the custom polygon, the user can also upload a custom shapefile using the using the upload shapefile tool and get a layer that is clipped to the custom shapefile.
 ### Steps
 1. Request a layer for a specific basin
