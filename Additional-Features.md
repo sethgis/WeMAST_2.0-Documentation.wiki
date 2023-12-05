@@ -44,7 +44,7 @@ Soil Moisture Index Timeseries
 
 
 # Geocoding
-One of the new features to be added to the second phase of the  WeMAST platform is the geocoding feature. Geocoding is the process of transforming place names or addresses to coordinates of latitude and longitude. This feature enables the user to do both geocoding and reverse geocoding in that they can search an area by name or coordinates and the area will be added to the map. This will enable the user to visualize and draw insights for a specific indicator for a specific area of their choice
+One of the new features added to the second phase of the WeMAST platform is the geocoding feature. Geocoding is the process of transforming place names or addresses to coordinates of latitude and longitude. This feature enables the user to do both geocoding and reverse geocoding in that they can search an area by name or coordinates and the area will be added to the map. This will enable the user to visualize and draw insights for a specific indicator for a specific area of their choice
 ### Steps
 1. Request a layer for a specific basin
 2. Search for an address of your choice on the geocoding control
