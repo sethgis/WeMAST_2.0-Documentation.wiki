@@ -14,11 +14,6 @@ In addition to a user visualizing a layer for a whole basin, the user can also d
 
 ![Group 14custom_polygon](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/8edea5ae-3541-4d5b-9b6a-11ae01fa4001)
 
-Vegetation Cover Timeseries
-![ndvi_timeseries](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/e92ff739-7063-4ae9-9def-8fb9e7a849cc)
-
-
-
 
 #  Custom Shapefile
 Just like the custom polygon, the user can also upload a custom shapefile using the using the upload shapefile tool and get a layer that is clipped to the custom shapefile.
@@ -41,6 +36,9 @@ The time series aspect can also be visualized as a line graph.
 4. To visualize timeseries data for another point, click on another point on the map. The statistics will change dynamically
 
 
- 
+ Vegetation Cover Timeseries
+![ndvi_timeseries](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/e92ff739-7063-4ae9-9def-8fb9e7a849cc)
+
+Soil Moisture Index
 ![smi_timeseries](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/9956bee5-c354-4241-a78f-3faa78546bbb)
 
