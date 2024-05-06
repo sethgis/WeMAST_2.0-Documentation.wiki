@@ -31,6 +31,10 @@ Just like the custom polygon, the user can also upload a custom shapefile using 
 ![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/10d234b4-0b67-4eb8-817d-421bbaf32846)
 
 
+![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/f58643f4-beea-4302-85b8-5f15f03708af)
+
+
+
 
 # Timeseries Monitoring
 The time series aspect can also be visualized as a line graph.
