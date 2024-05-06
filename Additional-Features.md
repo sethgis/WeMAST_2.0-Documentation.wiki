@@ -14,6 +14,10 @@ In addition to a user visualizing a layer for a whole basin, the user can also d
 
 ![Group 14custom_polygon](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/8edea5ae-3541-4d5b-9b6a-11ae01fa4001)
 
+### Statistics for custom polygon
+![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/84539a8d-d9c1-4d8e-b0cc-675abbf5d3a6)
+
+
 
 #  Custom Shapefile
 Just like the custom polygon, the user can also upload a custom shapefile using the using the upload shapefile tool and get a layer that is clipped to the custom shapefile.
