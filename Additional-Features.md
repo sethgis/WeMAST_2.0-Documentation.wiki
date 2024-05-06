@@ -17,6 +17,7 @@ In addition to a user visualizing a layer for a whole basin, the user can also d
 ### Statistics for custom polygon
 ![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/84539a8d-d9c1-4d8e-b0cc-675abbf5d3a6)
 
+![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/dbc16896-2536-481a-b1bf-6ff493065f61)
 
 
 #  Custom Shapefile
