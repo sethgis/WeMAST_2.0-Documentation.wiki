@@ -24,7 +24,7 @@ Just like the custom polygon, the user can also upload a custom shapefile using 
 
 
 
-![Group 15custom_shapefile](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/752766a0-d9eb-4687-aee1-de1aab8db0c2)
+![Group 17bvi_upload](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/97953660-3644-46ae-9710-c93e4b903832)
 
 
 # Timeseries Monitoring
