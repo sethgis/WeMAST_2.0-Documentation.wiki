@@ -87,7 +87,7 @@ Data collected by the mobile app is visualized on the map as points, with popups
 
 
 # User Profile
-This page shows the user profile and the data thy have collected using the mobile application. The data is summarised in a table, having their name, email, role, status and actions to download the collected data as a shapefile.
+This page shows the user profile and the data thy have collected using the mobile application once they have logged in. The data is summarized in a table, having their name, email, role, status and actions to download the collected data as a shapefile.
 ![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/149bff71-67af-491f-96fb-c941545431ed)
 
 
