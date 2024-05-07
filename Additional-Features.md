@@ -2,7 +2,9 @@ Additional Features that have been added to the WeMAST geoportal include:
 1. **Custom Polygon**
 2. **Custom Shapefile**
 3. **Geocoding & Reverse Geocoding**
-4. **TimeSeries Monitoring**
+4. **Time Series Monitoring**
+5. **Visualization of mobile data**
+6. **User Panel**
 
 #  Custom Polygon
 In addition to a user visualizing a layer for a whole basin, the user can also draw a custom polygon using the draw control on the layer and get a layer that is clipped to the drawn polygon.
@@ -76,6 +78,16 @@ In addition to searching for a place by placename, a user can also search for a 
 ![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/25d7c9c1-cca1-4e06-865b-6ec5a7573f94)
 
 ![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/24a81b4f-f8a0-4c62-9af2-91ad426fb20b)
+
+
+# Visualization of Mobile Data
+
+
+
+# User Panel
+This page shows the user profile and the data thy have collected using the mobile application. The data is summarised in a table, having their name, email, role, status and actions to download the collected data as a shapefile.
+![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/149bff71-67af-491f-96fb-c941545431ed)
+
 
 
 
