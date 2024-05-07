@@ -17,6 +17,7 @@ In addition to a user visualizing a layer for a whole basin, the user can also d
 ![Group 14custom_polygon](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/8edea5ae-3541-4d5b-9b6a-11ae01fa4001)
 
 ### Statistics for custom polygon
+Statistics for Land Use Land Cover and Fire Confidence layer.
 ![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/84539a8d-d9c1-4d8e-b0cc-675abbf5d3a6)
 
 ![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/dbc16896-2536-481a-b1bf-6ff493065f61)
@@ -35,6 +36,7 @@ Just like the custom polygon, the user can also upload a custom shapefile using 
 
 
 ### Statistics for custom shapefile
+Statistics for custom shapefile for Land Use Land Cover and Fire Confidence layer.
 ![image](https://github.com/sethgis/WeMAST_2.0-Documentation/assets/78821329/10d234b4-0b67-4eb8-817d-421bbaf32846)
 
 
