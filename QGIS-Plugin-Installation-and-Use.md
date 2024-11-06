@@ -27,6 +27,12 @@ To install and use the plugin, ensure that you have QGIS version 3.0 and later.
 3) The requested layers will load as captured in the screen shot below.
 ![image](https://github.com/user-attachments/assets/65045dca-7081-463e-bab8-66ae00c7ba9a)
 
+4) Two layers can also be loaded on QGIS, thus providing a leeway to compare the loaded layers.
+
+![image](https://github.com/user-attachments/assets/0ffc4e57-2b1f-4972-abcb-d1277246e7ad)
+
+
+
 
 
 
